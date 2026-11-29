@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-24 by Central Bank of Oman — 96 rates, first 60 shown. Updated 2026-11-24.</summary>
+<summary>Table as text: published 2026-11-24 by Central Bank of Oman (the API currently flags this table as stale) — 96 rates, first 60 shown. Updated 2026-11-29.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
